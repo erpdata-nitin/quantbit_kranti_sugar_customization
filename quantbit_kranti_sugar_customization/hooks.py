@@ -47,6 +47,13 @@ app_license = "mit"
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
+doctype_js = {
+    "Material Request" : "public/js/custom_material_request.js",
+    "Purchase Order" : "pu4lic/js/custom_purchase_order.js",
+    "Purchase Invoice" : "public/js/custom_purchase_invoice.js",
+    "Request for Quotation" : "public/js/custom_request_for_quotation.js",
+    "Supplier Quotation" : "public/js/custom_supplier_quotation.js",
+}
 
 # Svg Icons
 # ------------------
