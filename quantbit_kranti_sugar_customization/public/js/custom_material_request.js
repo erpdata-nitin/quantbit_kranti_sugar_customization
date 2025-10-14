@@ -1,10 +1,4 @@
 frappe.ui.form.on("Material Request", {
-    onload: function(frm) {
-        if (frm.is_new()) {
-            frm.set_value("custom_requested_name", frappe.session.user_fullname);
-        }
-    },
-
     update_child_field(frm, fieldname, value) {
         ["items"].forEach(table => {
             (frm.doc[table] || []).forEach(r => {
